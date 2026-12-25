@@ -1,0 +1,8 @@
+{
+  "name": "react-design-system",
+  "private": true,
+  "packageManager": "pnpm@11.21.0",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
