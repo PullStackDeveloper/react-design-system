@@ -1,0 +1,9 @@
+:root {
+  --color-brand: #3178c6;
+  --color-brand-strong: #235a97;
+  --color-on-brand: #ffffff;
+  --radius-md: 8px;
+  --space-sm: 10px;
+  --space-md: 20px;
+  --duration-fast: 200ms;
+}
