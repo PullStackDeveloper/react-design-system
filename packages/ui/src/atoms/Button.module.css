@@ -1,0 +1,14 @@
+.button {
+  padding: var(--space-sm) var(--space-md);
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--color-on-brand);
+  background: var(--color-brand);
+  font: 600 16px/1.2 system-ui, sans-serif;
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+
+.button:hover {
+  background: var(--color-brand-strong);
+}
