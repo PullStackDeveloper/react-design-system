@@ -5,5 +5,6 @@ export default defineMain({
     "../stories/**/*.stories.@(js|jsx|mjs|ts|tsx)"
   ],
   "addons": [],
-  "framework": "@storybook/react-vite"
+  "framework": "@storybook/react-vite",
+  "core": { "disableTelemetry": true }
 });
