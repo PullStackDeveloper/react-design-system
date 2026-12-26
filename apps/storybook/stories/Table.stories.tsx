@@ -1,5 +1,7 @@
 import {
   Choice,
+  Header,
+  IconButton,
   Pizza,
   SIZE_OPTIONS,
   Table,
@@ -26,6 +28,15 @@ function LiveTable() {
 
   return (
     <Table
+      top={
+        <Header name="Pull’s Pizzeria">
+          <IconButton
+            icon="reset"
+            label="Start again"
+            onClick={() => setSize('M')}
+          />
+        </Header>
+      }
       below={
         <Choice
           label="Size"
