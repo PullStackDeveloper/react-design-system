@@ -1,11 +1,15 @@
 :root {
   --purple-600: #5b2ba6;
   --purple-800: #3b1c6c;
+  --plum-900: #2a1740;
+  --sand-200: #fcebcf;
   --white: #ffffff;
 
   --color-brand: var(--purple-600);
   --color-brand-strong: var(--purple-800);
   --color-on-brand: var(--white);
+  --color-page: var(--sand-200);
+  --color-text: var(--plum-900);
 
   --font-text: 'DM Sans Variable', sans-serif;
 
