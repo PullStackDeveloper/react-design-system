@@ -1,4 +1,9 @@
-import { Choice, SIZE_OPTIONS } from '@pullstack/ui';
+import {
+  Choice,
+  SIZE_OPTIONS,
+  type Size,
+} from '@pullstack/ui';
+import { useState } from 'react';
 import { fn } from 'storybook/test';
 import preview from '../.storybook/preview';
 
@@ -14,4 +19,21 @@ export const Sizes = meta.story({
     value: 'M',
     onChange: fn(),
   },
+});
+
+function SizeChoice() {
+  const [size, setSize] = useState<Size>('M');
+
+  return (
+    <Choice
+      label="Size"
+      options={SIZE_OPTIONS}
+      value={size}
+      onChange={setSize}
+    />
+  );
+}
+
+export const WithState = meta.story({
+  render: () => <SizeChoice />,
 });
