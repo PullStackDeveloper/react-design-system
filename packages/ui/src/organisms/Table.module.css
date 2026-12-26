@@ -18,3 +18,9 @@
 .spot {
   width: 77%;
 }
+
+.below {
+  display: flex;
+  justify-content: flex-end;
+  padding: 6px 12px;
+}
