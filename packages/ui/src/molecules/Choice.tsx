@@ -1,3 +1,5 @@
+import styles from './Choice.module.css';
+
 type Option<Value> = {
   value: Value;
   name: string;
@@ -18,7 +20,11 @@ export function Choice<Value extends string>({
   onChange,
 }: ChoiceProps<Value>) {
   return (
-    <div role="radiogroup" aria-label={label}>
+    <div
+      className={styles.choice}
+      role="radiogroup"
+      aria-label={label}
+    >
       {options.map((option) => (
         <label key={option.value}>
           <input

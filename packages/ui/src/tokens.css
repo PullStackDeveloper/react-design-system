@@ -10,6 +10,8 @@
   --color-on-brand: var(--white);
   --color-page: var(--sand-200);
   --color-text: var(--plum-900);
+  --color-card: var(--white);
+  --color-focus: var(--plum-900);
   --color-shadow: color-mix(
     in srgb,
     var(--color-text) 35%,
