@@ -4,6 +4,7 @@ export { IconButton } from './atoms/IconButton';
 export { Stamp } from './atoms/Stamp';
 export { SIZE_OPTIONS, type Size } from './menu';
 export { Choice } from './molecules/Choice';
+export { Counter } from './organisms/Counter';
 export { Header } from './organisms/Header';
 export { Pizza } from './organisms/Pizza';
 export { Table } from './organisms/Table';
