@@ -1,6 +1,7 @@
 :root {
   --purple-600: #5b2ba6;
   --purple-800: #3b1c6c;
+  --red-600: #c9301c;
   --plum-900: #2a1740;
   --sand-100: #fffaf0;
   --plum-600: #66566f;
@@ -12,6 +13,8 @@
   --color-brand: var(--purple-600);
   --color-brand-strong: var(--purple-800);
   --color-on-brand: var(--white);
+  --color-alert: var(--red-600);
+  --color-on-alert: var(--white);
   --color-off: var(--sand-400);
   --color-off-strong: var(--sand-600);
   --color-on-off: var(--plum-600);
