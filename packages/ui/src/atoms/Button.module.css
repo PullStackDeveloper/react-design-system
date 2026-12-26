@@ -4,11 +4,16 @@
   border-radius: var(--radius-md);
   color: var(--color-on-brand);
   background: var(--color-brand);
+  box-shadow: 0 5px 0 var(--color-brand-strong);
   font: 400 20px/1.2 var(--font-display);
   cursor: pointer;
-  transition: background var(--duration-fast);
+  transition:
+    background var(--duration-fast),
+    translate var(--duration-press),
+    box-shadow var(--duration-press);
 }
 
-.button:hover {
-  background: var(--color-brand-strong);
+.button:active {
+  translate: 0 4px;
+  box-shadow: 0 1px 0 var(--color-brand-strong);
 }
