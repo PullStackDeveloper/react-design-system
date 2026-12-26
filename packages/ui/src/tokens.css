@@ -1,7 +1,12 @@
 :root {
-  --color-brand: #5b2ba6;
-  --color-brand-strong: #3b1c6c;
-  --color-on-brand: #ffffff;
+  --purple-600: #5b2ba6;
+  --purple-800: #3b1c6c;
+  --white: #ffffff;
+
+  --color-brand: var(--purple-600);
+  --color-brand-strong: var(--purple-800);
+  --color-on-brand: var(--white);
+
   --radius-md: 8px;
   --space-sm: 10px;
   --space-md: 20px;
