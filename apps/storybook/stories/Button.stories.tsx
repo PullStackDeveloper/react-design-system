@@ -21,3 +21,10 @@ export const AddToTheOrder = meta.story({
     price: '$14.00',
   },
 });
+
+export const Off = meta.story({
+  args: {
+    ...AddToTheOrder.input.args,
+    disabled: true,
+  },
+});
