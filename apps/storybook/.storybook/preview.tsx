@@ -1,5 +1,6 @@
 import { definePreview } from '@storybook/react-vite'
 import '@pullstack/ui/tokens.css';
+import '@pullstack/ui/fonts.css';
 
 export default definePreview({
   addons: [],

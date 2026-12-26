@@ -7,6 +7,8 @@
   --color-brand-strong: var(--purple-800);
   --color-on-brand: var(--white);
 
+  --font-text: 'DM Sans Variable', sans-serif;
+
   --radius-md: 8px;
   --space-sm: 10px;
   --space-md: 20px;

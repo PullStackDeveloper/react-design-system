@@ -5,7 +5,8 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
-    "./tokens.css": "./src/tokens.css"
+    "./tokens.css": "./src/tokens.css",
+    "./fonts.css": "./src/fonts.css"
   },
   "peerDependencies": {
     "react": "^19.0.0"
@@ -13,5 +14,8 @@
   "devDependencies": {
     "@types/react": "^19.3.4",
     "react": "^19.3.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1"
   }
 }
