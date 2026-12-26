@@ -7,3 +7,11 @@ export const SIZES: Record<Size, SizeInfo> = {
   M: { inches: 12, scale: 0.89 },
   L: { inches: 14, scale: 1 },
 };
+
+const ORDER: Size[] = ['S', 'M', 'L'];
+
+export const SIZE_OPTIONS = ORDER.map((value) => ({
+  value,
+  name: `${SIZES[value].inches} inches`,
+  show: `${SIZES[value].inches}″`,
+}));

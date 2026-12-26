@@ -1,2 +1,4 @@
 export { Button } from './atoms/Button';
+export { SIZE_OPTIONS, type Size } from './menu';
+export { Choice } from './molecules/Choice';
 export { Pizza } from './organisms/Pizza';
