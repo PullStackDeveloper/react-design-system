@@ -6,6 +6,6 @@ const meta = preview.meta({
   component: Button,
 });
 
-export const Primary = meta.story({
-  args: { children: 'Save changes' },
+export const AddToTheOrder = meta.story({
+  args: { children: 'Add to the order' },
 });
