@@ -13,4 +13,6 @@ const meta = preview.meta({
   ],
 });
 
-export const Base = meta.story();
+export const Medium = meta.story({
+  args: { size: 'M' },
+});

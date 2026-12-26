@@ -3,4 +3,7 @@
   background-image: url('../art/pizza-raw.webp');
   background-size: contain;
   filter: drop-shadow(0 10px 9px var(--color-shadow));
+  scale: var(--pizza-scale, 1);
+  transition: scale var(--duration-slow)
+    var(--ease-spring);
 }
