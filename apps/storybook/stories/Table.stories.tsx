@@ -1,5 +1,7 @@
 import {
+  Button,
   Choice,
+  Counter,
   Header,
   IconButton,
   Pizza,
@@ -25,32 +27,48 @@ export const WithPizza = meta.story({
 
 function LiveTable() {
   const [size, setSize] = useState<Size>('M');
+  const [orders, setOrders] = useState(0);
 
   return (
-    <Table
-      top={
-        <Header name="Pull’s Pizzeria">
-          <IconButton
-            icon="reset"
-            label="Start again"
-            onClick={() => setSize('M')}
+    <>
+      <Table
+        top={
+          <Header name="Pull’s Pizzeria">
+            <IconButton
+              icon="reset"
+              label="Start again"
+              onClick={() => setSize('M')}
+            />
+            <IconButton
+              icon="ticket"
+              label={`Your order: ${orders}`}
+              badge={orders}
+            />
+          </Header>
+        }
+        below={
+          <Choice
+            label="Size"
+            options={SIZE_OPTIONS}
+            value={size}
+            onChange={setSize}
           />
-        </Header>
-      }
-      below={
-        <Choice
-          label="Size"
-          options={SIZE_OPTIONS}
-          value={size}
-          onChange={setSize}
-        />
-      }
-    >
-      <Pizza size={size} />
-    </Table>
+        }
+      >
+        <Pizza size={size} />
+      </Table>
+      <Counter>
+        <Button
+          price="$14.00"
+          onClick={() => setOrders(orders + 1)}
+        >
+          Add to the order
+        </Button>
+      </Counter>
+    </>
   );
 }
 
-export const ThreeSizes = meta.story({
+export const TakingOrders = meta.story({
   render: () => <LiveTable />,
 });
