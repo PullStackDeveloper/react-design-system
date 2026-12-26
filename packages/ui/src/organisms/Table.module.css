@@ -1,0 +1,20 @@
+.cloth {
+  --square: 22px;
+  --two: calc(var(--square) * 2);
+  --stripe:
+    var(--color-check) 0 var(--square),
+    transparent var(--square) var(--two);
+
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-bottom: 4px solid var(--color-brand);
+  background:
+    repeating-linear-gradient(0deg, var(--stripe)),
+    repeating-linear-gradient(90deg, var(--stripe)),
+    var(--color-cloth);
+}
+
+.spot {
+  width: 77%;
+}

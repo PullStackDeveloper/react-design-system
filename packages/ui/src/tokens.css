@@ -2,6 +2,7 @@
   --purple-600: #5b2ba6;
   --purple-800: #3b1c6c;
   --plum-900: #2a1740;
+  --sand-100: #fffaf0;
   --sand-200: #fcebcf;
   --white: #ffffff;
 
@@ -11,6 +12,12 @@
   --color-page: var(--sand-200);
   --color-text: var(--plum-900);
   --color-card: var(--white);
+  --color-cloth: var(--sand-100);
+  --color-check: color-mix(
+    in srgb,
+    var(--color-brand) 15%,
+    transparent
+  );
   --color-focus: var(--plum-900);
   --color-shadow: color-mix(
     in srgb,
