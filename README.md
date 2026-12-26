@@ -23,6 +23,7 @@ Each step of a lesson is one commit, and each lesson ends in a tag.
 |---|---|---|
 | 1 | `lesson-01` | pnpm workspace, Storybook 11, design tokens and the first Button |
 | 2 | `lesson-02` | CSS variables as design tokens, and the pizza on the table, in three sizes |
+| 3 | `lesson-03` | Storybook components: Icon, IconButton, Stamp, Header and the order button |
 
 To see the code as it was at the end of a lesson:
 
