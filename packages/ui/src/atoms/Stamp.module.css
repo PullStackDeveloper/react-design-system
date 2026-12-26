@@ -1,0 +1,8 @@
+.stamp {
+  display: block;
+  width: 2em;
+  height: 2em;
+  background: currentColor;
+  mask-image: url('../art/pull-stamp.webp');
+  mask-size: contain;
+}
