@@ -41,4 +41,6 @@ To start from the empty folder, like the video, use the tag `lesson-00`.
 
 ## License
 
-[MIT](LICENSE)
+The code is under the [MIT license](LICENSE): use it, change it, sell it. Keep the copyright notice.
+
+The Pull character, its drawings and the "Pull Stack Developer" name are not part of that license. Replace them with your own before you publish or sell the app.
